@@ -16,7 +16,7 @@ check_iisapppool mdcapi
 check_iisapppool -name mdcapi
 
 .NOTES
-version : 2025/08/28
+version : 2026/09/09
 
 .LINK
 https://github.com/hytcloud/naemon-iisapppool.git
@@ -44,15 +44,15 @@ catch {
 
 switch ($state.Value) {
 	"Started" {
-		Write-Output "OK - Application Pool '$name' is running"
+		Write-Output "OK - Application Pool '$name' is running | pool=1;;;;"
 		exit 0
 	}
 	"Stopped" {
-		Write-Output "WARNING - Application Pool '$name' is stopped"
+		Write-Output "WARNING - Application Pool '$name' is stopped | pool=0;;;;"
 		exit 2
 	}
 	default {
-		Write-Output "UNKNOWN - Application Pool '$name' state: $($state.Value)"
+		Write-Output "UNKNOWN - Application Pool '$name' state: $($state.Value) | pool=0;;;;"
 		exit 3
 	}
 }

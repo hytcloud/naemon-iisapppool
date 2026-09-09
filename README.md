@@ -38,5 +38,5 @@ Checks the runtime status of a specified IIS Application Pool.
 - Returns CRITICAL if AppPool is missing or inaccessible
 - Returns UNKNOWN if WebAdministration module is unavailable or state is indeterminate
 - Exit codes follow Nagios plugin standards: 0=OK, 2=WARNING/CRITICAL, 3=UNKNOWN
-- Version: 2025/08/28
+- Version: 2026/09/09
 - [GitHub Repo](https://github.com/hytcloud/naemon-iisapppool.git)
